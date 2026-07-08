@@ -567,49 +567,6 @@ var meals = [
   },
   //meal 14
   {
-    imgUrl: "./assets/images/BBQPulledPork.avif",
-    rate: 4.7,
-    reviews: 412,
-    prepTime: 15,
-    cookTime: 240,
-    servings: 4,
-    difficulty: "Easy",
-    kitchen: "American",
-    mealName: "BBQ Pulled Pork",
-    mealDescription: "Slow-cooked tender pork in smoky barbecue sauce",
-    ingredients: [
-      "1kg pork shoulder",
-      "1 cup BBQ sauce",
-      "1/2 cup apple cider vinegar",
-      "2 tablespoons brown sugar",
-      "1 tablespoon paprika",
-      "1 tablespoon garlic powder",
-      "Burger buns",
-      "Coleslaw for serving"
-    ],
-    instructions: [
-      "Mix paprika, garlic powder, brown sugar, salt and pepper. Rub all over pork shoulder.",
-      "Place pork in slow cooker with apple cider vinegar and 1/2 cup water.",
-      "Cook on low for 8 hours or high for 4 hours until meat is very tender.",
-      "Remove pork and shred with two forks. Discard excess fat.",
-      "Return shredded pork to slow cooker, mix with BBQ sauce.",
-      "Serve on toasted buns with coleslaw on top."
-    ],
-    calories: 620,
-    protein: 48,
-    carbohydrates: 52,
-    fat: 22,
-    fiber: 3,
-    sodium: 1180,
-    tips: [
-      "Use pork shoulder for best results - it stays moist",
-      "Let pork rest before shredding for juicier meat",
-      "Make your own BBQ sauce for better flavor",
-      "Leftovers freeze well for up to 3 months"
-    ],
-  },
-  //meal 15
-  {
     imgUrl: "./assets/images/shrimpScampi.avif",
     rate: 4.8,
     reviews: 356,
@@ -652,7 +609,7 @@ var meals = [
       "Add extra lemon for bright, fresh taste"
     ],
   },
-  //meal 16
+  //meal 15
   {
     imgUrl: "./assets/images/creamySpaghettiCarbonara.avif",
     rate: 4.8,
@@ -695,7 +652,7 @@ var meals = [
       "Never add cream - authentic carbonara is made with eggs only"
     ],
   },
-  //meal 17
+  //meal 16
   {
     imgUrl: "./assets/images/chickenTikkaMasala.avif",
     rate: 4.7,
@@ -739,7 +696,7 @@ var meals = [
       "Serve with naan bread and basmati rice"
     ],
   },
-  //meal 18
+  //meal 17
   {
     imgUrl: "./assets/images/classicBeefBurger.avif",
     rate: 4.6,
@@ -782,7 +739,7 @@ var meals = [
       "Toast buns for better texture and flavor"
     ],
   },
-  //meal 19
+  //meal 18
   {
     imgUrl: "./assets/images/padThai.avif",
     rate: 4.8,
